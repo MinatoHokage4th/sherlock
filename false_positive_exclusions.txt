@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codecademy
@@ -10,6 +11,7 @@ Codolio
 DMOJ
 DeviantArt
 Discord.bio
+Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -35,6 +37,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Weebly
 Wikipedia
 YandexMusic
 authorSTREAM
