@@ -3,15 +3,12 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 DMOJ
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -20,7 +17,6 @@ Instapaper
 Kongregate
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -33,11 +29,9 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
-Weebly
 Wikipedia
 YandexMusic
 authorSTREAM
@@ -48,5 +42,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
